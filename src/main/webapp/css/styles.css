@@ -117,3 +117,141 @@ button:hover {
 .authentication-error a {
     color: lightgreen;
 }
+/* Client-level page headings */
+.client-header h1 {
+    color: red;
+}
+
+.client-header h2 {
+    color: cyan;
+}
+
+.client-role {
+    color: red;
+    font-weight: bold;
+}
+
+/* Root-level page headings for Phase 6 */
+.root-header h1 {
+    color: lime;
+}
+
+.root-header h2 {
+    color: orange;
+}
+
+.root-role {
+    color: lime;
+    font-weight: bold;
+}
+
+/* SQL command interface */
+.connection-information {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 15px 10px 30px;
+}
+
+.command-form {
+    margin: 0 auto;
+}
+
+.sql-input {
+    display: block;
+    width: 65%;
+    max-width: 1000px;
+    min-height: 240px;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: 1px solid gray;
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    resize: vertical;
+}
+
+/* SQL interface control buttons */
+.command-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.results-information {
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+/* Execution results */
+.execution-results {
+    padding: 10px 20px 30px;
+    overflow-x: auto;
+}
+
+.execution-results h4 {
+    margin: 5px 0 20px;
+}
+
+/* Dynamically generated SQL result tables */
+.results-table {
+    border-collapse: collapse;
+    margin: 0 auto;
+    color: black;
+    font-size: 14px;
+}
+
+.results-table th {
+    background-color: red;
+    color: black;
+    border: 2px solid black;
+    padding: 5px 12px;
+}
+
+.results-table td {
+    background-color: #d3d3d3;
+    border: 2px solid black;
+    padding: 5px 12px;
+}
+
+.results-table tbody tr:nth-child(even) td {
+    background-color: #eeeeee;
+}
+
+/* Database execution messages */
+.success-message,
+.error-message {
+    display: inline-block;
+    padding: 12px 20px;
+    font-weight: bold;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    max-width: 90%;
+}
+
+.success-message {
+    background-color: lime;
+    color: black;
+}
+
+.error-message {
+    background-color: red;
+    color: white;
+}
+
+/* Adjust the SQL input area on smaller screens */
+@media screen and (max-width: 768px) {
+    .sql-input {
+        width: 90%;
+    }
+
+    .command-buttons {
+        flex-wrap: wrap;
+    }
+}
