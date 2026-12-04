@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CNT 4714 Fall 2026 - Project 4 Enterprise System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Welcome to the Fall 2026 Project 4 Enterprise System</h1>
+
+    <h2>A Servlet/JSP-based Multi-tiered Enterprise Application Using A Tomcat Container</h2>
+
+    <h3>- User Authentication Page -</h3>
+</header>
+
+<hr>
+
+<!-- Submit user credentials to the authentication servlet. -->
+<main class="authentication-form">
+
+    <form action="authenticate" method="post">
+
+        <table>
+            <tr>
+                <td>
+                    <label for="username">UserName</label>
+                </td>
+                <td>
+                    <input type="text"
+                           id="username"
+                           name="username"
+                           autocomplete="username"
+                           required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="password">Password</label>
+                </td>
+                <td>
+                    <input type="password"
+                           id="password"
+                           name="password"
+                           autocomplete="current-password"
+                           required>
+                </td>
+            </tr>
+        </table>
+
+        <button type="submit" class="execute-button">
+            Click To Authenticate
+        </button>
+
+    </form>
+
+</main>
+
+<hr>
+
+</body>
+</html>

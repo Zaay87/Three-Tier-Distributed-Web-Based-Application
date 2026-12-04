@@ -1,0 +1,119 @@
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page headings */
+header {
+    padding: 15px;
+}
+
+h1 {
+    font-size: 28px;
+    color: yellow;
+}
+
+h2 {
+    font-size: 23px;
+    color: lime;
+}
+
+h3 {
+    font-size: 21px;
+    color: red;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid gray;
+}
+
+/* Authentication form */
+.authentication-form {
+    padding: 60px 20px 45px;
+}
+
+.authentication-form table {
+    margin: 0 auto;
+    border-spacing: 12px;
+}
+
+.authentication-form label {
+    color: yellow;
+    display: block;
+    text-align: left;
+}
+
+.authentication-form input {
+    background-color: #70651e;
+    color: white;
+    border: 1px solid gray;
+    padding: 5px;
+    width: 190px;
+}
+
+/* Shared button styling */
+button {
+    background-color: #70651e;
+    border: 2px outset gray;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #91832a;
+}
+
+.execute-button {
+    color: lime;
+}
+
+.reset-button {
+    color: red;
+}
+
+.clear-button {
+    color: yellow;
+}
+
+/* Authentication error page */
+.error-heading {
+    color: yellow;
+    background-color: blue;
+    display: inline-block;
+    padding: 15px;
+}
+
+.authentication-error {
+    margin-top: 90px;
+}
+
+.authentication-error h2 {
+    color: red;
+    font-size: 56px;
+    margin-bottom: 80px;
+}
+
+.authentication-error p {
+    color: lightgreen;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.authentication-error .access-denied {
+    color: red;
+}
+
+.authentication-error a {
+    color: lightgreen;
+}
